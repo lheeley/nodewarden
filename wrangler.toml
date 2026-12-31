@@ -22,7 +22,7 @@ SIGNUPS_ALLOWED = "true" # Change to "false" and push after creating your accoun
 [[d1_databases]]
 binding = "DB"
 database_name = "nodewarden-db"
-database_id = "bf19e68f1bd74e60acbca770ca0ca546"
+database_id = "3b227f22-cfd3-4152-b060-47bfebf85e1a"
 
 [[durable_objects.bindings]]
 name = "NOTIFICATIONS_HUB"
