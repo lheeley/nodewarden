@@ -16,7 +16,7 @@ run_worker_first = true
 crons = [ "*/5 * * * *" ]
 
 [vars]
-DOMAIN = "https://your-custom-domain.com" # Or your *.workers.dev URL
+DOMAIN = "https://passwords.tarnpooters.co.uk" # Or your *.workers.dev URL
 SIGNUPS_ALLOWED = "true" # Change to "false" and push after creating your account
 
 [[d1_databases]]
@@ -34,7 +34,7 @@ class_name = "BackupTransferRunner"
 
 [[kv_namespaces]]
 binding = "ATTACHMENTS_KV"
-id = "<PASTE_YOUR_KV_NAMESPACE_ID_HERE>"
+id = "bf19e68f1bd74e60acbca770ca0ca546"
 
 [[migrations]]
 tag = "v1-notifications-hub"
