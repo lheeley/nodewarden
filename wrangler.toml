@@ -15,9 +15,14 @@ run_worker_first = true
 [triggers]
 crons = [ "*/5 * * * *" ]
 
+[vars]
+DOMAIN = "https://your-custom-domain.com" # Or your *.workers.dev URL
+SIGNUPS_ALLOWED = "true" # Change to "false" and push after creating your account
+
 [[d1_databases]]
 binding = "DB"
 database_name = "nodewarden-db"
+database_id = "bf19e68f1bd74e60acbca770ca0ca546"
 
 [[durable_objects.bindings]]
 name = "NOTIFICATIONS_HUB"
@@ -29,6 +34,7 @@ class_name = "BackupTransferRunner"
 
 [[kv_namespaces]]
 binding = "ATTACHMENTS_KV"
+id = "<PASTE_YOUR_KV_NAMESPACE_ID_HERE>"
 
 [[migrations]]
 tag = "v1-notifications-hub"
